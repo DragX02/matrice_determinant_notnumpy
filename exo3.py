@@ -28,4 +28,7 @@ def determinant(A):
     return d
 
 m=[[2,1,1],[1,2,1],[1,1,2]]
+
+print("déterminant d’une matrice par la méthode du pivot de Gauss-Jordan")
+print("="*8)
 print(determinant(m))

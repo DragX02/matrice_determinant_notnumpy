@@ -53,3 +53,6 @@ def inverse_gauss_jordan(A):
 
 mat=[[1,2],[3,4]]
 print(inverse_gauss_jordan(mat))
+print("=====================================================")
+for row in mat:
+    print(row)
